@@ -1,9 +1,14 @@
 import java.util.Random;
 import java.util.Scanner;
 
-public class GuessTheNumber {
+public class main {
 
     public static void main(String[] args) {
+        Random random = new Random();
+        Scanner scanner = new Scanner(System.in);
+        int number = random.nextInt(100) + 1;
+        int guess = -1;
+        int attempts = 0;
 
         System.out.println("================================");
         System.out.println("     GUESS THE NUMBER GAME");
